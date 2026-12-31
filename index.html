@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LinkedIn Lite</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav hidden" id="nav">
+      <a href="#/jobs" class="brand">LinkedIn Lite</a>
+      <a href="#/jobs" data-route="jobs">Jobs</a>
+      <a href="#/network" data-route="network">My Network</a>
+      <a href="#/messages" data-route="messages">Messages</a>
+      <a href="#/profile" data-route="profile">Me</a>
+      <a href="#" id="logout">Logout</a>
+    </nav>
+  </header>
+
+  <main class="wrap" id="app"><p class="muted">Loading...</p></main>
+  <div class="toast" id="toast"></div>
+
+  <!-- Supabase browser client (loaded from a CDN, so the site is pure static files) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
