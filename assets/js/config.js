@@ -5,6 +5,6 @@
 // (see supabase/schema.sql) controls what it can read and write.
 // NEVER put the service_role key in this file or in this repository.
 window.APP_CONFIG = {
-  SUPABASE_URL: 'https://YOUR-PROJECT-REF.supabase.co',
-  SUPABASE_ANON_KEY: 'YOUR-ANON-KEY'
+  SUPABASE_URL: 'https://dfcmsvennzvjgpfbzdnm.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_y7HL3o_EnrBnOvi-LJARog_oyk5Etfu'
 };
